@@ -127,6 +127,7 @@ details[open]>summary::after{content:"Close";background:var(--berry);color:#fff}
 .pic{margin:20px 0 0;max-width:42em}
 .pic img{display:block;max-width:100%;height:auto;border-radius:4px}
 .pic.small{max-width:300px}
+.pic.mark{margin:12px 0 0;max-width:none;text-align:center}.pic.mark img{width:min(100%,300px);margin:auto}.pic.mark figcaption{font:400 clamp(20px,1.75vw,24px)/1.45 var(--serif);color:var(--ink);margin-top:8px}.pic.mark+p{margin-top:8px;text-align:center}
 .pic.wide{max-width:none}.pic.wide img{width:100%}
 figcaption{font-size:16px;line-height:1.4;margin-top:8px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px;margin-top:20px}
